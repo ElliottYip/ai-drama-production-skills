@@ -1,0 +1,4 @@
+interface:
+  display_name: "竖屏短剧剪辑"
+  short_description: "按通过镜头、台词与声音设定生成剪辑单、字幕和成片。"
+  default_prompt: "为指定剧集读取通过素材与台词，生成自动剪辑和字幕交付物。"

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["event_id", "kind", "route", "timeline", "validation"],
+  "properties": {
+    "event_id": {"type": "string"},
+    "kind": {"enum": ["dialogue", "narration", "source_voice", "ambience", "transient_sfx", "synchronized_foley", "music"]},
+    "route": {"enum": ["dry_locked_voice", "source_processed_voice", "licensed_library", "stable_audio_sfx", "mmaudio", "foleycrafter", "h3_companion", "none"]},
+    "source_profile": {"type": ["string", "null"]},
+    "source_anchor": {"type": ["object", "null"]},
+    "timeline": {
+      "type": "object",
+      "required": ["in", "out"],
+      "properties": {"in": {"type": "number"}, "out": {"type": "number"}}
+    },
+    "validation": {
+      "type": "object",
+      "required": ["speech_policy", "continuity_policy"],
+      "properties": {
+        "speech_policy": {"enum": ["registered_dialogue_only", "no_speech", "not_applicable"]},
+        "continuity_policy": {"enum": ["continuous", "frame_aligned", "one_shot", "not_applicable"]}
+      }
+    }
+  },
+  "additionalProperties": true
+}

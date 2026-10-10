@@ -1,0 +1,65 @@
+{
+  "snapshot_date": "2026-10-10",
+  "entries": [
+    {
+      "skill": "ai-manjus-production",
+      "source_skill_sha256": "81b71d334632fe3b8712cd596e9f9b7b56233f3071eddcbbb82145520d4e5b6e",
+      "snapshot_date": "2026-10-10",
+      "file_count": 86
+    },
+    {
+      "skill": "ai-manjus-production-lite",
+      "source_skill_sha256": "0573c410d9bf312bf0a5acd2218aa5459e5b2717c15f476048608b4b8af825a0",
+      "snapshot_date": "2026-10-10",
+      "file_count": 3
+    },
+    {
+      "skill": "ai-manjus-production-human-gates",
+      "source_skill_sha256": "8fcb32e2c056f3a62f733e2762db0f94248582057b681fb13086c0e149844860",
+      "snapshot_date": "2026-10-10",
+      "file_count": 3
+    },
+    {
+      "skill": "ai-manjus-picture-drama",
+      "source_skill_sha256": "b28e710bbe09600f80f25291677356452c7d4b0c3bd73654eef1b3e34fe00f27",
+      "snapshot_date": "2026-10-10",
+      "file_count": 9
+    },
+    {
+      "skill": "ip-drama-adapter",
+      "source_skill_sha256": "0a6ce2e2d9760929237a187a1adf2cd67b561e3eee3f19c3d0235d7ddf54251a",
+      "snapshot_date": "2026-10-10",
+      "file_count": 2
+    },
+    {
+      "skill": "live-action-prompt-director",
+      "source_skill_sha256": "cdcae3c9bbcfc5d6dc03360891d98ae5885d8189221f0220cc05909cd7402474",
+      "snapshot_date": "2026-10-10",
+      "file_count": 2
+    },
+    {
+      "skill": "drama-generation-controller",
+      "source_skill_sha256": "af82544bd9cd9bd74b08a362f40cecc4a76e036b81f1d7bb129d729007d6e900",
+      "snapshot_date": "2026-10-10",
+      "file_count": 6
+    },
+    {
+      "skill": "drama-qc-gate",
+      "source_skill_sha256": "73a4a6a9b3af7275cebc60ad78c94760ff476520cfa65a8125921c1000fb61c8",
+      "snapshot_date": "2026-10-10",
+      "file_count": 4
+    },
+    {
+      "skill": "vertical-drama-editor",
+      "source_skill_sha256": "742676668160b7a104f95b2f76128d40039b05deb064675648bbaff9648c1a76",
+      "snapshot_date": "2026-10-10",
+      "file_count": 3
+    },
+    {
+      "skill": "screenplay-director-rag",
+      "source_skill_sha256": "99818f878da238d697222ef9644eef35f037f0d92a49c0607e91634962cc3990",
+      "snapshot_date": "2026-10-10",
+      "file_count": 31
+    }
+  ]
+}

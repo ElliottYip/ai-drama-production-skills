@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["id", "status", "provider", "model_version", "stage", "trigger", "effect", "mitigation", "confidence", "evidence", "last_verified", "regression_test"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^MB-(CAND-)?[0-9]{3}$"},
+    "status": {"enum": ["candidate", "confirmed", "deprecated"]},
+    "provider": {"type": "string", "minLength": 1},
+    "model_version": {"type": "string", "minLength": 1},
+    "stage": {"enum": ["story", "storyboard", "audio", "image", "video", "edit", "qc"]},
+    "trigger": {"type": "object"},
+    "effect": {"type": "string", "minLength": 1},
+    "mitigation": {"type": "string", "minLength": 1},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "evidence": {"type": "array", "minItems": 1},
+    "last_verified": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "regression_test": {"type": "string", "minLength": 1}
+  },
+  "additionalProperties": true
+}

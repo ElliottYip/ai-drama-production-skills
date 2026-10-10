@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 漫剧全流程制作"
+  short_description: "统一管理剧本、分镜、生成、声音、剪辑和质检交付。"
+  default_prompt: "使用 $ai-manjus-production 为这个已授权项目建立共享资产目录，并从剧本推进到短剧成片。"

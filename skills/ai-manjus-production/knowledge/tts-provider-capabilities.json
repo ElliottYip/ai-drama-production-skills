@@ -1,0 +1,74 @@
+{
+  "schema_version": 2,
+  "providers": [
+    {
+      "provider": "kie",
+      "model": "google/gemini-3-1-flash-tts",
+      "capabilities": {
+        "separate_director_context": true,
+        "generation_mode": "continuous_master",
+        "single_request_multi_turn": true,
+        "stable_voice_id": true,
+        "voice_clone": false,
+        "emotion_control": "natural_language_plus_enums",
+        "timestamps": false,
+        "text_normalization": "adapter_required",
+        "hard_timeout": true
+      }
+    },
+    {
+      "provider": "local",
+      "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice",
+      "capabilities": {
+        "separate_director_context": true,
+        "single_request_multi_turn": false,
+        "generation_mode": "scene_block_master",
+        "recommended_block_seconds": [8, 25],
+        "max_automatic_attempts_per_block": 3,
+        "alignment": "word_timestamp_or_post_slice_asr_iterative",
+        "stable_voice_id": true,
+        "voice_clone": false,
+        "emotion_control": "natural_language_instruct",
+        "timestamps": false,
+        "text_normalization": "adapter_required",
+        "hard_timeout": true,
+        "known_risks": ["onset_timbre_drift", "reference_tail_echo_in_icl", "long_text_pace_drift", "missing_eos"]
+      }
+    },
+    {
+      "provider": "local",
+      "model": "Qwen3-TTS-12Hz-1.7B-Base-VoiceClone",
+      "capabilities": {
+        "separate_director_context": true,
+        "single_request_multi_turn": false,
+        "generation_mode": "scene_block_master",
+        "recommended_block_seconds": [8, 25],
+        "max_automatic_attempts_per_block": 3,
+        "alignment": "word_timestamp_or_post_slice_asr_iterative",
+        "stable_voice_id": true,
+        "voice_clone": true,
+        "emotion_control": "natural_language_instruct",
+        "timestamps": false,
+        "text_normalization": "adapter_required",
+        "hard_timeout": true,
+        "known_risks": ["onset_timbre_drift", "reference_tail_echo_in_icl", "long_text_pace_drift", "missing_eos"]
+      }
+    },
+    {
+      "provider": "minimax",
+      "model": "speech-2.8-hd",
+      "availability": "credential_required",
+      "capabilities": {
+        "separate_director_context": false,
+        "generation_mode": "continuous_master",
+        "single_request_multi_turn": true,
+        "stable_voice_id": true,
+        "voice_clone": true,
+        "emotion_control": "voice_setting_and_inline_interjections",
+        "timestamps": true,
+        "text_normalization": "adapter_required",
+        "hard_timeout": true
+      }
+    }
+  ]
+}

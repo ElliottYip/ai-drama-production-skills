@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "canonical_core": "ai-manjus-production",
+  "branches": {
+    "ai-manjus-production-lite": {
+      "medium": "video",
+      "policy": "low-overhead",
+      "requires_h3_tail_frame_contract": true
+    },
+    "ai-manjus-production-human-gates": {
+      "medium": "video",
+      "policy": "four-human-gates",
+      "requires_h3_tail_frame_contract": true
+    },
+    "ai-manjus-picture-drama": {
+      "medium": "still-picture-drama",
+      "policy": "automatic",
+      "requires_h3_tail_frame_contract": false,
+      "requires_still_handoff_contract": true
+    }
+  },
+  "required_knowledge": [
+    "screenplay-director-rag"
+  ],
+  "optional_knowledge": {
+    "minimax-h3-prompt-rag": "fallback: ai-manjus-production/references/h3-prompt-contract.md"
+  },
+  "specialists": [
+    "ip-drama-adapter",
+    "live-action-prompt-director",
+    "drama-generation-controller",
+    "drama-qc-gate",
+    "vertical-drama-editor"
+  ]
+}

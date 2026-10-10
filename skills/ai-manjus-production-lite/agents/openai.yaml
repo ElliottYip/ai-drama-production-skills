@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI Manjus Production Lite"
+  short_description: "快速分支，完整保留剧情、连续性、声音与AV质检合同"
+  default_prompt: "Use $ai-manjus-production-lite to produce this authorized 9:16 Chinese AI drama with fewer artifacts while preserving all canonical story, asset, continuity, audio, and QC contracts."
+policy:
+  allow_implicit_invocation: true

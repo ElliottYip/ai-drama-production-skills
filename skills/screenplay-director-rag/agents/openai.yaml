@@ -1,0 +1,4 @@
+interface:
+  display_name: "剧本导演 RAG"
+  short_description: "检索开放剧本中的桥接、对白节奏与戏剧结构范例"
+  default_prompt: "Use $screenplay-director-rag to retrieve licensed screenplay examples for this story, bridge, or dialogue problem."

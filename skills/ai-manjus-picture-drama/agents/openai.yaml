@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI Manjus 图片漫剧"
+  short_description: "重文本、状态连续、中文配音的9:16图片漫剧"
+  default_prompt: "Use $ai-manjus-picture-drama to turn this authorized story into a 9:16 Chinese picture drama with screenplay RAG, explicit still-state handoffs, locked voices, captions, ambience, SFX, and full AV review."
+policy:
+  allow_implicit_invocation: true

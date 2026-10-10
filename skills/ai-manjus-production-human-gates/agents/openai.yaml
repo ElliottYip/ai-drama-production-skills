@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI Manjus Human Gates"
+  short_description: "完整机器合同加四个关键人工确认点"
+  default_prompt: "Use $ai-manjus-production-human-gates to enforce all canonical contracts and pause only at story, director previs, assets/first frames, and final edit gates."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,39 @@
+{
+  "episode": "E##",
+  "shots": [
+    {
+      "shot_id": "E##-S01",
+      "start_snapshot": {},
+      "end_snapshot": {}
+    }
+  ],
+  "handoffs": [
+    {
+      "from_shot_id": "E##-S01",
+      "to_shot_id": "E##-S02",
+      "link_type": "cut",
+      "previous_end_snapshot": {
+        "location_zone": "",
+        "characters": {},
+        "props": {},
+        "action_phase": "",
+        "screen_direction": "",
+        "camera_state": ""
+      },
+      "current_start_snapshot": {
+        "location_zone": "",
+        "characters": {},
+        "props": {},
+        "action_phase": "",
+        "screen_direction": "",
+        "camera_state": ""
+      },
+      "carry_forward": [],
+      "next_action_only": "",
+      "forbidden_restarts": [],
+      "bridge_beats": [],
+      "rag_source_ids": [],
+      "serial_dependency": false
+    }
+  ]
+}
