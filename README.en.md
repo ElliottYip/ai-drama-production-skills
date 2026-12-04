@@ -1,5 +1,7 @@
 # AI Drama Production Skills
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`b8e125b`). **Engineering check** 2026-12-03 (Los Angeles), covering suite contracts and component regression scripts. Run `make verify` at the repository root. Model-behavior records carry last_verified dates of 2026-08-12 for the listed versions and scenarios. The TTS capability table has no per-entry live-test date.
+
 A ten-skill workflow connecting story adaptation, storyboards, character assets, audio, generation, quality review and editing. Explicit inputs and checks keep production decisions traceable.
 
 [中文](README.md) · **English**

@@ -5,6 +5,8 @@ description: Convert an approved vertical-drama episode script into shared-asset
 
 # Live-Action Prompt Director
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`b8e125b`). Model-behavior records carry last_verified dates of 2026-08-12 for the listed versions and scenarios. The TTS capability table has no per-entry live-test date.
+
 Own only `DIRECTION_LOCKED`. Do not rewrite the locked story or dialogue and do not submit generation jobs.
 
 ## Minimal input

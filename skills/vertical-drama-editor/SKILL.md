@@ -5,6 +5,8 @@ description: Assemble QC-approved AI-drama shots into a 9:16 episode with aligne
 
 # Vertical Drama Editor
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`b8e125b`). Model-behavior records carry last_verified dates of 2026-08-12 for the listed versions and scenarios. The TTS capability table has no per-entry live-test date.
+
 Own only `EDIT_LOCKED`. Edit approved sources; never invent missing plot facts or unplanned dialogue.
 
 ## Minimal input

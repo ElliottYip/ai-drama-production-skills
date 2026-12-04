@@ -5,6 +5,8 @@ description: Create or revise an authorized novel-IP vertical-drama episode with
 
 # IP Drama Adapter
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`b8e125b`). Model-behavior records carry last_verified dates of 2026-08-12 for the listed versions and scenarios. The TTS capability table has no per-entry live-test date.
+
 Own only the `STORY_LOCKED` stage. Do not write image/video prompts or solve provider constraints.
 
 ## Minimal input
