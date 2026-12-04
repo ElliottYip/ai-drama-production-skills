@@ -5,6 +5,8 @@ description: Execute approved KIE/H3 generation, compile and verify provider wor
 
 # Drama Generation Controller
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`b8e125b`). Model-behavior records carry last_verified dates of 2026-08-12 for the listed versions and scenarios. The TTS capability table has no per-entry live-test date.
+
 只负责 provider 能力、workflow 编译、提交、监控和下载。读取批准请求，不加载小说或改写镜头意图。
 
 ## 提交合同

@@ -5,6 +5,8 @@ description: Run one hash-bound unified admission check for generated drama shot
 
 # Drama QC Gate
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`b8e125b`). Model-behavior records carry last_verified dates of 2026-08-12 for the listed versions and scenarios. The TTS capability table has no per-entry live-test date.
+
 Provider completed 永远先进入 quarantine。每个正常镜头只运行一次 `scripts/shot_admission.py`，输出一个 `shot-admission-receipt.json`；逐帧曲线作为附件，仅失败时展开。
 
 ## 统一镜头准入

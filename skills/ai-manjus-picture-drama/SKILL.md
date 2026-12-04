@@ -5,6 +5,8 @@ description: Produce an authorized 9:16 Chinese picture drama from source text u
 
 # AI Manjus Picture Drama
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`b8e125b`). Model-behavior records carry last_verified dates of 2026-08-12 for the listed versions and scenarios. The TTS capability table has no per-entry live-test date.
+
 `canonical_parent: ai-manjus-production`
 
 This is a medium branch. Resolve and record the canonical sibling path/version/hash as specified in `references/branch-contract.md`. It inherits story, evidence, asset, voice, subtitle, QC, and architecture contracts, but replaces moving-shot execution with still-sequence direction.

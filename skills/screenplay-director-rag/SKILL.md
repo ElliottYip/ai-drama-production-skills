@@ -5,6 +5,8 @@ description: Retrieve legally reusable screenplay and teleplay evidence for scen
 
 # 剧本导演 RAG
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`b8e125b`). Model-behavior records carry last_verified dates of 2026-08-12 for the listed versions and scenarios. The TTS capability table has no per-entry live-test date.
+
 把本 Skill 当作案例检索器，不当作新的总控或规则库。它提供可追溯的剧本片段和抽象技法；项目的事实、人物、对白与授权仍以项目自身真相源为准。
 
 ## 三层检索

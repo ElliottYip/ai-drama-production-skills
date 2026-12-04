@@ -5,6 +5,8 @@ description: Produce an authorized Chinese 9:16 AI vertical drama with the full 
 
 # AI Manjus Production — Human Gates
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`b8e125b`). Model-behavior records carry last_verified dates of 2026-08-12 for the listed versions and scenarios. The TTS capability table has no per-entry live-test date.
+
 `canonical_parent: ai-manjus-production`
 
 This branch changes approval policy only. Read `references/branch-contract.md`, resolve the canonical sibling as specified there, record its path/version/hash, and load all listed contracts. Machine validations run before every gate; human approval never waives a failed hard contract.

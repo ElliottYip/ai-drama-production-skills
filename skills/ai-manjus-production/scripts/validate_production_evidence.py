@@ -32,7 +32,7 @@ try:
     story=load(story_path)
     if story.get('kind')!='screenplay_rag_bundle' or story.get('approved') is not True:
         raise ValueError(f'invalid screenplay_rag_bundle receipt: {story_path}')
-    story_validator=Path.home()/'.codex/skills/screenplay-director-rag/scripts/validate_application_receipt.py'
+    story_validator=Path(__file__).resolve().parents[2] / 'screenplay-director-rag/scripts/validate_application_receipt.py'
     check=subprocess.run([sys.executable,str(story_validator),str(story_path)],capture_output=True,text=True)
     if check.returncode: raise ValueError(f'screenplay RAG bundle failed: {check.stdout.strip() or check.stderr.strip()}')
     for key,kind in [('behavior_match_receipt','model_behavior_match'),('h3_rag_receipt','h3_prompt_rag')]:

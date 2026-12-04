@@ -5,6 +5,8 @@ description: Prepare an authorized AI vertical-drama project from source and scr
 
 # AI 漫剧生成前总控
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`b8e125b`). Model-behavior records carry last_verified dates of 2026-08-12 for the listed versions and scenarios. The TTS capability table has no per-entry live-test date.
+
 只维护生成前真相源、阶段状态和提交许可。不编译 H3 workflow，不解释摄影标签能力，不计算视频指标，不实现 watcher，也不审生成结果。
 
 ## 生成前流水线

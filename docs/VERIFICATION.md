@@ -8,3 +8,11 @@ All 16 bundled test scripts and the skill-family integrity check passed. The pub
 
 检查针对公开副本，不改变本机已安装的 Skills。
 Checks apply to the public package; installed skills remain unchanged.
+
+## 2026-12-03 · Los Angeles
+
+套件清单与 16 个回归脚本通过。模型行为库的 10 条记录保留 2026-08-12 的原始复核日期。
+
+Validated the suite manifest and ran all 16 component test scripts. The production evidence checker now resolves its story validator from the same installation.
+
+下次复核在线模型时，记录服务商、模型版本或可识别的端点、实测日期、输入样例和结果。
